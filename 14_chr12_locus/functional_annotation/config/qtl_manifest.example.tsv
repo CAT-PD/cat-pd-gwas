@@ -1,0 +1,2 @@
+dataset	qtl_type	tissue	gene	gene_col	assembly	file	chr_col	pos_col	variant_col	p_col	beta_col	se_col	ref_col	alt_col
+EXAMPLE_DATASET	eQTL	EXAMPLE_BRAIN_TISSUE	ETNK1		GRCh38	/absolute/path/to/qtl_results.tsv	chromosome	position	variant_id	pvalue	beta	se	ref	alt

@@ -1,0 +1,19 @@
+name: chr12-postgwas
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10,<3.14
+  - pandas>=2.0,<3.0
+  - numpy>=1.24,<3.0
+  - matplotlib>=3.7,<4.0
+  - openpyxl>=3.1,<4.0
+  - requests>=2.31,<3.0
+  - r-base>=4.2
+  - r-data.table
+  - r-ggplot2
+  - r-coloc
+  - bedtools
+  - plink=1.90
+  - ucsc-liftover
+  - ucsc-bigbedtobed

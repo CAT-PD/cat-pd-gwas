@@ -1,0 +1,2 @@
+analysis	gwas	qtl	out_name	g_snp	g_beta	g_varbeta	g_maf	q_snp	q_beta	q_varbeta	q_maf	gwas_n	qtl_n	case_fraction
+EXAMPLE_COMPARISON	/absolute/path/to/gwas.tsv	/absolute/path/to/qtl.tsv	example_comparison	SNP	BETA	VARBETA	MAF	SNP	BETA	VARBETA	MAF	6259		0.38

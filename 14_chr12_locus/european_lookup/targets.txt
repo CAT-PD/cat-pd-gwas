@@ -1,0 +1,9 @@
+12	23030918	rs10743448	chr12 lead
+12	23030103	rs78334131	chr12 credible set
+12	23009356	rs7316156	chr12 haplotype
+12	23011838	rs80184703	chr12 haplotype
+12	23013449	rs75354144	chr12 haplotype
+12	23015217	rs10842093	chr12 haplotype
+4	89704960	rs356182	positive control (SNCA)
+4	89750398	rs28412513	positive control (SNCA group B)
+1	210708067	rs17016736	chr1q32 (KCNH1 region), suggestive
