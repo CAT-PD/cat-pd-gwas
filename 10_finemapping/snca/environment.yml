@@ -1,0 +1,13 @@
+name: chr12-finemapping-qc
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - r-base>=4.3
+  - r-data.table
+  - r-ggplot2
+  - r-susier
+  - bcftools>=1.17
+  - plink>=1.90
+

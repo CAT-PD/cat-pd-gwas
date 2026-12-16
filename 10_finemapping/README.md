@@ -1,0 +1,5 @@
+# Finemapping
+
+SuSiE-RSS fine-mapping (susieR 0.14.2) of the SNCA (snca/) and chromosome 12 (chr12/) loci with in-sample linkage disequilibrium from the imputed dosages of the analysed participants, after checking consistency between summary statistics and LD (estimate_s_rss, kriging_rss). Each locus has its own folder with the code as run for that locus. The two pipelines are the same except that in snca/ the locus label and title are configurable (LOCUS_LABEL, LOCUS_TITLE in config.example.sh) and each locus has its own figure script; they are kept separate so that each folder reproduces its reported results exactly. In each folder, copy config.example.sh to config.private.sh, edit the paths, and run run_all.sh; EXPECTED_RESULTS.md lists the expected results. The individual-level conditional analysis at SNCA is in 09_conditional_analyses/individual_level_SNCA/.
+
+No participant-level data are included. Paths are placeholders (`/path/to/...`); set them for your environment (see the `config` files where present).

@@ -1,0 +1,16 @@
+SCHEME STDERR
+AVERAGEFREQ ON
+MINMAXFREQ ON
+SEPARATOR TAB
+MARKER MARKER
+ALLELE EA NEA
+EFFECT BETA
+STDERR SE
+FREQ EAF
+PVALUE P
+WEIGHT N
+PROCESS /path/to/project/Post_GWAS/GWAS_analysis/15_metal_gwama/CAS_metal_input.tsv
+PROCESS /path/to/project/Post_GWAS/GWAS_analysis/15_metal_gwama/MDE_metal_input.tsv
+OUTFILE /path/to/project/Post_GWAS/GWAS_analysis/15_metal_gwama/METAL_CAS_MDE_ .tbl
+ANALYZE HETEROGENEITY
+QUIT

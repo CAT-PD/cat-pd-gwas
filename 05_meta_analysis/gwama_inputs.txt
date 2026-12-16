@@ -1,0 +1,3 @@
+/path/to/project/Post_GWAS/GWAS_analysis/15_metal_gwama/CAS_gwama_input.txt
+/path/to/project/Post_GWAS/GWAS_analysis/15_metal_gwama/MDE_gwama_input.txt
+/path/to/project/Post_GWAS/GWAS_analysis/15_metal_gwama/EUR_gwama_input.txt
