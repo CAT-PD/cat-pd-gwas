@@ -8,7 +8,7 @@
 
 ## Summary
 
-This is the online repository for the manuscript titled **"Parkinson’s disease at the crossroads of East and West: a biobank and genome-wide association study in Central Asia and the Transcaucasus"**. This study focuses on the genome-wide association study of Parkinson's disease in the Central Asia–Transcaucasia Parkinson's Disease (CAT-PD) cohort.
+This is the online repository for the manuscript titled **"Parkinson’s disease in Central Asia and the Transcaucasus: biobank and genome-wide association study"**. This study focuses on the genome-wide association study of Parkinson's disease in the Central Asia–Transcaucasia Parkinson's Disease (CAT-PD) cohort.
 
 
 ## Data statement
