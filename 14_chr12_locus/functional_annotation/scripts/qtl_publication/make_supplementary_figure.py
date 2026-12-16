@@ -10,7 +10,7 @@ import pandas as pd
 
 
 # ============================================================
-# Lancet Neurology–style plotting defaults
+# Journal-style plotting defaults
 # ============================================================
 
 plt.rcParams.update({
@@ -59,23 +59,23 @@ OUTDIR.mkdir(
 
 PDF = (
     OUTDIR
-    / "Supplementary_Figure_chr12_LancetNeurology.pdf"
+    / "Supplementary_Figure_chr12_GWAS_QTL.pdf"
 )
 
 PNG = (
     OUTDIR
-    / "Supplementary_Figure_chr12_LancetNeurology.png"
+    / "Supplementary_Figure_chr12_GWAS_QTL.png"
 )
 
 TIFF = (
     OUTDIR
-    / "Supplementary_Figure_chr12_LancetNeurology.tiff"
+    / "Supplementary_Figure_chr12_GWAS_QTL.tiff"
 )
 
 CAPTION_FILE = (
     WORK
     / "publication_outputs"
-    / "Supplementary_Figure_chr12_LancetNeurology_caption.txt"
+    / "Supplementary_Figure_chr12_GWAS_QTL_caption.txt"
 )
 
 
@@ -614,7 +614,7 @@ ax.invert_yaxis()
 # Final spacing and export
 # ============================================================
 
-# Lancet-style figure: no title inside the image.
+# Journal-style figure: no title inside the image.
 fig.subplots_adjust(
     left=0.19,
     right=0.965,
@@ -681,7 +681,7 @@ CAPTION_FILE.write_text(
 # Completion message
 # ============================================================
 
-print("Saved Lancet Neurology-style figure:")
+print("Saved journal-style figure:")
 print(PDF)
 print(PNG)
 print(TIFF)
